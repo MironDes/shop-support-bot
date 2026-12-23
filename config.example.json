@@ -1,0 +1,12 @@
+{
+  "shop_name": "Интернет-магазин",
+  "site_url": "https://example.com/",
+  "catalog_url": "https://example.com/catalog",
+  "manager_users": [],
+  "faq": [
+    {
+      "keywords": ["доставк"],
+      "answer": "Условия доставки указаны на сайте магазина."
+    }
+  ]
+}

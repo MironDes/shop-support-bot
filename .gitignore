@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*.json
+!config.example.json
+secrets/
+*.pem
+*.key
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite3*
+.pytest_cache/
+.ruff_cache/

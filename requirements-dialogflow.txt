@@ -1,0 +1,2 @@
+-r requirements.txt
+google-cloud-dialogflow==2.54.0
